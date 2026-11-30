@@ -2,7 +2,7 @@
 
 I like sitting between the business problem and the code: understanding what people actually need, then shipping something they use.
 
-🔭 **Now:** building RAG agents and LLM-powered tools for enterprise and defense clients at **IndraMind** (Indra Group) · taking **SovrHarvest** to NASA's global round · while studying a dual degree in Computer Science and Business at **UC3M**
+🔭 **Now:** building RAG agents and LLM-powered tools for enterprise and defense clients at **IndraMind** (Indra Group) · taking **SovrHarvest** to NASA's global round · while studying a dual degree in Computer Science and Business Administration at **UC3M**
 
 🛒 **Before that:** I learned to build and sell online by bootstrapping a racing-jacket brand: 1,800+ orders at a €75 average order value, with zero ad spend, just organic TikTok content and a lot of trial and error.
 
