@@ -1,16 +1,19 @@
-## Hi there 👋
+Hi, I'm Alejandro 👋
 
-<!--
-**alxxsooro/alxxsooro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS + Business student at UC3M (Madrid) and Data & AI Intern at IndraMind (Indra Group), where I build LLM agents and RAG systems for enterprise and public-sector clients. I like sitting between the business problem and the code: understanding what users need, then shipping something they actually use.
 
-Here are some ideas to get you started:
+🏆 Winner – NASA Space Apps Challenge 2026, Madrid · Founder of an e-commerce brand that reached €138k in revenue
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Featured projects
+Project	What it is	Stack
+🌱 SovrHarvest · live	Tells farmers what to plant next on their own plot, using 44 years of NASA climate and satellite data. I built the decision engine. NASA Space Apps Madrid winner.	Python, FastAPI
+🔎 Evidentia	Agentic AI tool that stress-tests research papers: counter-arguments, source quality and supporting literature. NVIDIA Hack-a-Claw hackathon.	Python, Nemotron, FastAPI
+🏷️ Saverly · live	Finds discount codes for any Shopify store, with automatic Shopify detection and a request queue for new stores.	Next.js, TypeScript, FastAPI, Supabase
+💸 Pennywise · live	AI financial education platform. I led a team of 5 and built the backend, auth and chat persistence.	Next.js, FastAPI, Supabase
+Stack
+
+AI: LLM agents, RAG, prompt and context design · Backend: Python, FastAPI, SQL, Supabase · Frontend: Next.js, TypeScript, React · Automation: n8n · Daily tools: Claude Code, Codex, GitHub Copilot
+
+Contact
+
+LinkedIn · asororod@gmail.com · Madrid, Spain
