@@ -24,7 +24,6 @@ I like sitting between the business problem and the code: understanding what peo
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/SQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
 ![LLM agents](https://img.shields.io/badge/LLM%20agents%20%26%20RAG-412991?style=flat&logo=openai&logoColor=white)
 
 ### Contact
